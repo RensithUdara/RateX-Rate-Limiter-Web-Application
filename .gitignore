@@ -8,4 +8,6 @@ frontend/dist/
 *.tsbuildinfo
 .DS_Store
 .env.example
-config.bat
+.env
+.env.local
+.env.production
